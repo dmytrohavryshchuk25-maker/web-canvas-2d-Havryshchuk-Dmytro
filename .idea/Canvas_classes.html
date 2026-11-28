@@ -1,0 +1,36 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My_Canvas</title>
+    <link rel="stylesheet" href="Design_canvas.css">
+</head>
+<body>
+<div class="func_container">
+    <aside class="sidebar">
+        <button id="write" class="btn">Draw</button>
+        <button id="erase" class="btn">Erase</button>
+        <button id="reset" class="btn">Reset</button>
+        <button id="clear" class="btn">Clear</button>
+        <button id="stamp" class="btn">Stamp</button>
+    </aside>
+
+    <header class="header">
+        <div class="line_width">
+            <span>Min</span>
+            <input type="range" min="8" max="20" value="8">
+            <span>Max</span>
+        </div>
+
+        <div class="color_choose">
+            <label for="color_choose">Color</label>
+            <input type="color" id="color_choose">
+        </div>
+    </header>
+    <main class="canvas_container">
+        <canvas id="canvas"></canvas>
+    </main>
+</div>
+<script src="Canvas_logic.js"></script>
+</body>
+</html>
